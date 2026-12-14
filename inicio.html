@@ -55,7 +55,21 @@
  <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.02 3.2a12.55 12.55 0 0 0-10.7 19.1L3.65 28.8l6.65-1.74A12.6 12.6 0 1 0 16.02 3.2Zm0 22.9c-1.9 0-3.77-.5-5.4-1.46l-.39-.23-3.95 1.03 1.05-3.85-.25-.4a10.45 10.45 0 1 1 8.94 4.91Zm5.73-7.82c-.31-.16-1.85-.91-2.14-1.01-.29-.11-.5-.16-.71.16-.21.31-.82 1.01-1.01 1.22-.19.21-.37.24-.68.08-.31-.16-1.31-.48-2.49-1.54-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.11-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.37 4.75.75.32 1.33.51 1.78.65.75.24 1.43.21 1.97.13.6-.09 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg>
 </a>
 <script>
-document.querySelectorAll('.menu-toggle').forEach(button=>{const menu=button.classList.contains('content-menu-toggle')?document.querySelector('.content-mobile-menu'):document.querySelector('.mobile-menu');button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));menu.classList.toggle('is-open',open);});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{button.setAttribute('aria-expanded','false');menu.classList.remove('is-open');}));});
+document.querySelectorAll('.content-menu-toggle').forEach(button=>{
+ const menu=document.querySelector('.content-mobile-menu');
+ const closeMenu=()=>{button.setAttribute('aria-expanded','false');menu.classList.remove('is-open');};
+ button.addEventListener('click',event=>{
+  event.stopPropagation();
+  const open=button.getAttribute('aria-expanded')!=='true';
+  button.setAttribute('aria-expanded',String(open));
+  menu.classList.toggle('is-open',open);
+ });
+ menu.addEventListener('click',event=>event.stopPropagation());
+ document.addEventListener('click',event=>{
+  if(!event.target.closest('.content-menu-bar')) closeMenu();
+ });
+ document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu();});
+});
 document.getElementById('valuationForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const msg=['Pedido de avaliação de imóvel','Nome: '+f.get('nome'),'Telefone: '+f.get('telefone'),'Localização: '+f.get('localizacao'),'Tipo: '+f.get('tipo')].join('\n');window.open('https://wa.me/351924852309?text='+encodeURIComponent(msg),'_blank','noopener');});
 </script>
 </body></html>
