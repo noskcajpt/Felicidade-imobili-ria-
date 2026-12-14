@@ -312,3 +312,61 @@ body.premium-home.content-page .property-grid::-webkit-scrollbar-thumb{backgroun
  body.premium-home.content-page .property-card{flex:0 0 min(82vw,340px)}
  body.premium-home.content-page .property-image{height:220px}
 }
+
+
+/* Primeira impressão — apresentação mais organizada e editorial */
+body.premium-home:not(.content-page) .site-header{
+ position:absolute;top:0;left:0;width:100%;height:104px;padding:22px clamp(24px,6vw,88px);
+ display:flex;align-items:center;justify-content:space-between;border:0;background:linear-gradient(180deg,rgba(15,14,12,.42),transparent);z-index:15
+}
+body.premium-home:not(.content-page) .site-brand{display:flex;flex-direction:column;line-height:1.15;text-shadow:0 2px 12px #0005}
+body.premium-home:not(.content-page) .site-brand span{font-size:10px;letter-spacing:3px;color:#e5d7bd}
+body.premium-home:not(.content-page) .site-brand strong{font:600 23px/1.1 'Playfair Display',serif;letter-spacing:1.2px;color:#fff}
+body.premium-home:not(.content-page) .site-brand small{font-size:8px;letter-spacing:1.5px;margin-top:7px;color:#e4dccd}
+body.premium-home:not(.content-page) .premium-hero{min-height:720px;background:#171613}
+body.premium-home:not(.content-page) .hero-image{background-position:center 52%;transform:scale(1.025)}
+body.premium-home:not(.content-page) .hero-overlay{
+ background:linear-gradient(90deg,rgba(15,14,12,.91) 0%,rgba(15,14,12,.76) 36%,rgba(15,14,12,.28) 72%,rgba(15,14,12,.12) 100%),linear-gradient(0deg,rgba(12,11,10,.58),transparent 42%),linear-gradient(180deg,rgba(12,11,10,.24),transparent 25%)
+}
+body.premium-home:not(.content-page) .hero-inner{
+ width:min(1380px,100%);padding:150px clamp(28px,8vw,120px) 90px;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);gap:clamp(20px,5vw,80px)
+}
+body.premium-home:not(.content-page) .hero-copy{max-width:720px}
+body.premium-home:not(.content-page) .hero-copy .gold-eyebrow{display:flex;align-items:center;gap:13px;font-size:10px;letter-spacing:3px;margin-bottom:28px}
+body.premium-home:not(.content-page) .hero-copy .gold-eyebrow:before{content:"";width:34px;height:1px;background:#d9b875}
+body.premium-home:not(.content-page) .hero-copy h1{font-size:clamp(52px,6vw,88px);line-height:1.04;letter-spacing:-1.8px;max-width:760px;margin-bottom:25px}
+body.premium-home:not(.content-page) .hero-copy h1 em{display:inline-block;color:#dfc18a}
+body.premium-home:not(.content-page) .hero-intro{font-size:15px;line-height:1.85;max-width:455px;color:#eee8dd;margin-bottom:30px}
+body.premium-home:not(.content-page) .hero-agent{min-height:0;align-self:stretch;justify-content:center;align-items:flex-end}
+body.premium-home:not(.content-page) .hero-agent img{height:min(76vh,760px);max-height:none;max-width:115%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 22px 35px #0008)}
+body.premium-home:not(.content-page) .landing-advance{min-width:190px;padding:16px 20px;background:linear-gradient(135deg,#c7a466,#98713a);border:1px solid rgba(238,211,158,.8);font-size:10px;letter-spacing:2px;box-shadow:0 12px 30px #0004;transition:transform .2s,filter .2s}
+body.premium-home:not(.content-page) .landing-advance:hover{transform:translateY(-3px);filter:brightness(1.08);color:#fff}
+body.premium-home:not(.content-page) .landing-advance span{color:#fff;font-size:17px}
+body.premium-home:not(.content-page) .hero-ami{font-size:9px;letter-spacing:1.8px;color:#e0d5c2;margin-top:27px}
+body.premium-home:not(.content-page) .hero-menu-toggle{border-color:rgba(229,210,174,.75);background:rgba(20,19,17,.32);backdrop-filter:blur(8px)}
+body.premium-home:not(.content-page) .scroll-cue{display:none!important}
+@media(max-width:900px) and (min-width:651px){
+ body.premium-home:not(.content-page) .hero-inner{grid-template-columns:minmax(0,1fr) minmax(230px,.7fr);padding-left:5vw;padding-right:5vw}
+ body.premium-home:not(.content-page) .hero-copy h1{font-size:clamp(46px,6.2vw,66px)}
+ body.premium-home:not(.content-page) .hero-agent img{max-width:125%;height:min(70vh,650px)}
+}
+@media(max-width:650px){
+ body.premium-home:not(.content-page) .site-header{height:82px;padding:13px 22px;background:linear-gradient(180deg,rgba(15,14,12,.38),transparent)}
+ body.premium-home:not(.content-page) .site-brand span{font-size:8px;letter-spacing:2.5px}
+ body.premium-home:not(.content-page) .site-brand strong{font-size:19px}
+ body.premium-home:not(.content-page) .site-brand small{font-size:7px;letter-spacing:1px;margin-top:5px}
+ body.premium-home:not(.content-page) .premium-hero{min-height:100svh;height:100svh}
+ body.premium-home:not(.content-page) .hero-image{background-position:58% center}
+ body.premium-home:not(.content-page) .hero-overlay{background:linear-gradient(90deg,rgba(15,14,12,.88),rgba(15,14,12,.58) 70%,rgba(15,14,12,.3)),linear-gradient(0deg,rgba(12,11,10,.68),transparent 55%)}
+ body.premium-home:not(.content-page) .hero-inner{padding:112px 24px 45px;display:block}
+ body.premium-home:not(.content-page) .hero-copy{max-width:86%}
+ body.premium-home:not(.content-page) .hero-copy .gold-eyebrow{font-size:8px;letter-spacing:2px;margin-bottom:19px}
+ body.premium-home:not(.content-page) .hero-copy .gold-eyebrow:before{width:22px}
+ body.premium-home:not(.content-page) .hero-copy h1{font-size:clamp(36px,9.5vw,49px);line-height:1.08;letter-spacing:-.8px;margin-bottom:16px}
+ body.premium-home:not(.content-page) .hero-intro{font-size:12px;line-height:1.7;max-width:290px;margin-bottom:20px}
+ body.premium-home:not(.content-page) .hero-agent{position:absolute;right:-12px;bottom:0;width:58%;height:47%;min-height:0;opacity:.76;z-index:1;overflow:hidden}
+ body.premium-home:not(.content-page) .hero-agent img{height:100%;width:100%;max-width:100%;object-fit:contain;object-position:right bottom;transform:none}
+ body.premium-home:not(.content-page) .hero-ami{font-size:7px;letter-spacing:1px;margin-top:20px;max-width:250px}
+ body.premium-home:not(.content-page) .landing-advance{min-width:165px;padding:13px 16px;font-size:9px}
+ body.premium-home:not(.content-page) .hero-menu-toggle{right:22px;top:17px}
+}
