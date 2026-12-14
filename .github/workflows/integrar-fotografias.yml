@@ -3,7 +3,7 @@ name: Integrar fotografias dos imóveis
 on:
   push:
     paths:
-      - "felicidade-assets-imoveis.zip"
+      - "fotografias.part*"
 
 permissions:
   contents: write
@@ -17,19 +17,19 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Extrair fotografias
+      - name: Reunir e extrair fotografias
         run: |
-          test -f felicidade-assets-imoveis.zip
-          unzip -o felicidade-assets-imoveis.zip -d .
+          cat fotografias.part00 fotografias.part01 fotografias.part02 > fotografias.zip
+          unzip -o fotografias.zip -d .
           test -d assets
           find assets -type f | sort
-          rm felicidade-assets-imoveis.zip
+          rm fotografias.part00 fotografias.part01 fotografias.part02 fotografias.zip
 
       - name: Guardar fotografias no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
-          git add -u felicidade-assets-imoveis.zip
+          git add -u fotografias.part00 fotografias.part01 fotografias.part02
           git commit -m "Adicionar fotografias reais dos imóveis"
           git push
