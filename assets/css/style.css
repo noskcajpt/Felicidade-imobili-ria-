@@ -582,3 +582,36 @@ body.premium-home .content-mobile-menu a{transition:padding-left .25s,color .25s
 body.premium-home .content-mobile-menu a:hover{padding-left:8px;color:#dfc184}
 @media(hover:none){body.premium-home .property-card:hover,body.premium-home .portal-card:hover,body.premium-home .contact-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Ajustes de interação solicitados */
+body.premium-home:not(.content-page) .hero-menu-toggle,
+body.premium-home:not(.content-page) .mobile-menu,
+body.premium-home.content-page>.mobile-menu{display:none!important}
+
+/* WhatsApp: botão verde reconhecível, sem decoração dourada */
+body.premium-home .whatsapp-float{
+  display:grid!important;
+  place-items:center;
+  width:62px;
+  height:62px;
+  right:22px;
+  bottom:22px;
+  border:0!important;
+  border-radius:50%;
+  background:#25D366!important;
+  color:#fff!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+body.premium-home .whatsapp-float svg{width:34px;height:34px;display:block}
+body.premium-home .whatsapp-float:hover{
+  background:#20bd5a!important;
+  color:#fff!important;
+  transform:translateY(-3px) scale(1.04);
+  box-shadow:0 12px 30px rgba(0,0,0,.32);
+}
+@media(max-width:650px){
+  body.premium-home .whatsapp-float{width:60px;height:60px;right:17px;bottom:18px}
+  body.premium-home .whatsapp-float svg{width:33px;height:33px}
+}
