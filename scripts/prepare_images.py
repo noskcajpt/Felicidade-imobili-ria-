@@ -28,8 +28,9 @@ src_pattern = re.compile(r'\bsrc=(["\'])([^"\']+\.(?:jpg|jpeg))(?:\?[^"\']*)?\1'
 updated = 0
 for html in ROOT.rglob("*.html"):
     original = html.read_text(encoding="utf-8")
+    if "<picture" in original.lower():
+        continue
     def wrap(match):
-        nonlocal_dummy = None
         tag = match.group(0)
         src_match = src_pattern.search(tag)
         if not src_match:
