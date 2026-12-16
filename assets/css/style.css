@@ -599,3 +599,22 @@ body.premium-home .whatsapp-float:hover{
   body.premium-home .whatsapp-float{width:60px;height:60px;right:17px;bottom:18px}
   body.premium-home .whatsapp-float svg{width:33px;height:33px}
 }
+
+/* Formulários e informação legal */
+.contact-form-section{max-width:760px;margin:58px auto;padding:clamp(22px,5vw,42px);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.contact-form-section>p:not(.eyebrow){color:var(--muted)}
+.valuation-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.valuation-form label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600;color:var(--ink)}
+.valuation-form input,.valuation-form select,.valuation-form textarea{width:100%;min-width:0;padding:13px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font:inherit}
+.valuation-form textarea{resize:vertical}
+.valuation-form input:focus,.valuation-form select:focus,.valuation-form textarea:focus{outline:2px solid #d5b77b;outline-offset:1px}
+.valuation-form .full-field{grid-column:1/-1}
+.valuation-form .form-consent{display:flex;flex-direction:row;align-items:flex-start;gap:9px;font-size:12px;font-weight:400;line-height:1.55}
+.valuation-form .form-consent input{width:17px;height:17px;flex:0 0 17px;margin:2px 0}
+.valuation-form .gold-cta{grid-column:1/-1;justify-self:start;cursor:pointer}
+.valuation-form small{grid-column:1/-1;color:var(--muted);font-size:11px}
+.legal-content{max-width:850px;margin:42px auto 70px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,5vw,42px)}
+.legal-content h2{font-size:1.35rem;margin:28px 0 8px}
+.legal-content p,.legal-content li{color:#5d584f}
+.legal-warning{padding:14px 16px;background:#f7f0e2;border-left:3px solid var(--green);font-size:13px}
+@media(max-width:650px){.valuation-form{grid-template-columns:1fr}.valuation-form .full-field,.valuation-form .gold-cta,.valuation-form small{grid-column:1}.contact-form-section{margin:38px auto}.legal-content{margin:28px auto 50px}}
