@@ -7,4 +7,24 @@
 <meta property="og:description" content="Entre em contacto com Felicidade Cambinda por WhatsApp, email ou Instagram para esclarecer dúvidas sobre imóveis, compra ou venda em Leiria.">
 <meta property="og:url" content="https://noskcajpt.github.io/Felicidade-imobili-ria-/contactos.html">
 <meta name="twitter:card" content="summary">
-</head><body><div class="wrap"><header><a class="brand" href="index.html">FELICIDADE <span>CAMBINDA</span></a><span class="agency">CENTURY 21 CARDEIRA &amp; COSTA · AMI 15521</span></header><nav class="main-nav"><a href="index.html">Início</a><a href="imoveis.html">Imóveis</a><a href="sobre.html">Sobre mim</a><a href="servicos.html">Serviços</a><a class="active" href="contactos.html">Contactos</a></nav><section class="page-hero"><p class="eyebrow">Vamos conversar</p><h1>O próximo passo<br><em>começa com uma mensagem.</em></h1><p>Tem dúvidas sobre um imóvel ou pretende comprar ou vender? Entre em contacto.</p></section><section class="contact-grid"><a class="contact-card" href="https://wa.me/351924852309"><span>WHATSAPP</span><h2>+351 924 852 309</h2><p>Envie uma mensagem diretamente.</p><b>Conversar ↗</b></a><a class="contact-card" href="mailto:Felicidade.cambinda@gmail.com"><span>EMAIL</span><h2>Enviar email</h2><p>Felicidade.cambinda@gmail.com</p><b>Escrever ↗</b></a><a class="contact-card" href="https://www.instagram.com/felicidade_cambinda/"><span>INSTAGRAM</span><h2>Redes sociais</h2><p>Acompanhe novidades e imóveis.</p><b>Visitar perfil ↗</b></a></section><p class="note">Felicidade Cambinda · Century 21 Cardeira &amp; Costa · AMI 15521</p><footer><a href="index.html">← Voltar ao início</a></footer></div></body></html>
+</head><body><div class="wrap"><header><a class="brand" href="index.html">FELICIDADE <span>CAMBINDA</span></a><span class="agency">CENTURY 21 CARDEIRA &amp; COSTA · AMI 15521</span></header><nav class="main-nav"><a href="index.html">Início</a><a href="imoveis.html">Imóveis</a><a href="sobre.html">Sobre mim</a><a href="servicos.html">Serviços</a><a class="active" href="contactos.html">Contactos</a></nav><section class="page-hero"><p class="eyebrow">Vamos conversar</p><h1>O próximo passo<br><em>começa com uma mensagem.</em></h1><p>Tem dúvidas sobre um imóvel ou pretende comprar ou vender? Entre em contacto.</p></section><section class="contact-grid"><a class="contact-card" href="https://wa.me/351924852309"><span>WHATSAPP</span><h2>+351 924 852 309</h2><p>Envie uma mensagem diretamente.</p><b>Conversar ↗</b></a><a class="contact-card" href="mailto:Felicidade.cambinda@gmail.com"><span>EMAIL</span><h2>Enviar email</h2><p>Felicidade.cambinda@gmail.com</p><b>Escrever ↗</b></a><a class="contact-card" href="https://www.instagram.com/felicidade_cambinda/"><span>INSTAGRAM</span><h2>Redes sociais</h2><p>Acompanhe novidades e imóveis.</p><b>Visitar perfil ↗</b></a></section>
+<section class="contact-form-section">
+ <p class="eyebrow">Contacto direto</p><h2>Envie uma mensagem</h2>
+ <p>Preencha os campos e será preparada uma mensagem no WhatsApp para a Felicidade.</p>
+ <form class="valuation-form contact-form" id="contactForm">
+  <label>Nome<input name="nome" autocomplete="name" required placeholder="O seu nome"></label>
+  <label>Email<input name="email" type="email" autocomplete="email" required placeholder="nome@email.com"></label>
+  <label>Telefone<input name="telefone" type="tel" autocomplete="tel" placeholder="+351 ..."></label>
+  <label>Assunto<select name="assunto" required><option value="">Selecione</option><option>Comprar um imóvel</option><option>Vender um imóvel</option><option>Marcar uma visita</option><option>Pedir avaliação</option><option>Outro assunto</option></select></label>
+  <label class="full-field">Mensagem<textarea name="mensagem" rows="5" required placeholder="Escreva aqui a sua mensagem"></textarea></label>
+  <label class="form-consent full-field"><input type="checkbox" name="consentimento" required> Li a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e aceito que os dados sejam usados para responder ao meu pedido.</label>
+  <button class="gold-cta" type="submit">PREPARAR MENSAGEM ↗</button>
+  <small>Este formulário não guarda nem envia dados automaticamente. Abre o WhatsApp com a mensagem preparada; confirme o envio na aplicação.</small>
+ </form>
+</section><p class="note">Felicidade Cambinda · Century 21 Cardeira &amp; Costa · AMI 15521</p><footer><a href="index.html">← Voltar ao início</a></footer></div><script>
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();const f=new FormData(this);if(!f.get('consentimento'))return;
+ const msg=['Pedido de contacto pelo site','Nome: '+f.get('nome'),'Email: '+f.get('email'),'Telefone: '+(f.get('telefone')||'Não indicado'),'Assunto: '+f.get('assunto'),'Mensagem: '+f.get('mensagem')].join('\\n');
+ window.open('https://wa.me/351924852309?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script></body></html>
